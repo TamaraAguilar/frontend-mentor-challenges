@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [View repo](https://github.com/TamaraAguilar/frontend-mentor-challenges/tree/main/product-preview-card-component)
-- Live Site URL: [View live site](https://tamaraaguilar.github.io/frontend-mentor-challenges/product-preview-card-component/)
+- Solution URL: [View repo](https://github.com/TamaraAguilar/frontend-mentor-challenges/tree/main/product-preview-card-component-main)
+- Live Site URL: [View live site](https://tamaraaguilar.github.io/frontend-mentor-challenges/product-preview-card-component-main/)
 
 ## My process
 
