@@ -15,8 +15,8 @@ I'm using these challenges to build my frontend skills, with a focus on:
 
 | Challenge | Stack | Solution | Live site |
 |-----------|-------|----------|-----------|
-| Recipe page | HTML, Tailwind | [Code](./recipe-page-main) | [View](https://TamaraAguilar.github.io/your-repo-name/recipe-page-main/) |
-| Product preview card component | HTML, Tailwind | [Code](./product-preview-card-component-main) | [View](https://TamaraAguilar.github.io/your-repo-name/product-preview-card-component-main/) |
+| Recipe page | HTML, Tailwind | [Code](./recipe-page-main) | [View](https://TamaraAguilar.github.io/frontend-mentor-challenges/recipe-page-main/) |
+| Product preview card component | HTML, Tailwind | [Code](./product-preview-card-component-main) | [View](https://TamaraAguilar.github.io/frontend-mentor-challenges/product-preview-card-component-main/) |
 
 Each project folder has its own README with screenshots, a link to view the solution, what I learned, and the setup steps.
 
@@ -28,7 +28,9 @@ Each project folder has its own README with screenshots, a link to view the solu
 
 ## AI collaboration
 
-All the code is handwritten, and I test and apply everything myself.
+### AI Collaboration
+
+All the code is handwritten and tested by me. I used Claude as a chatbot mostly to ask about Tailwind classes and HTML tags, and to help write this README.
 
 ## Running a project locally
 
